@@ -193,3 +193,15 @@ customreduce = function(arr, callback, initialval){
 }
 let accarr = [2,35,8,98,67,3,91,4,7];
 console.log(customreduce(accarr, (acc, num)=> acc + num, 0))
+
+
+
+// Create custom forEach.
+let customforeach = (arr, callback) => {
+    for(let i =0; i<arr.length; i++){
+        callback(arr[i]);
+    }
+}
+let arreach = [2,35,8,98,67,3,91,4,7];
+console.log(customforeach(arreach, num => num+2));
+// unfinished question
