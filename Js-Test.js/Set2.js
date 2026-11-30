@@ -181,3 +181,15 @@ let numarr = [56,62,72,26,51,12,36,84];
 console.log(customfilter(numarr, integers => integers>50));
 console.log(customfilter(numarr, num => num % 3 === 0));
 
+
+
+// Create custom implementation of reduce.
+customreduce = function(arr, callback, initialval){
+    let result = initialval;
+    for(let i=0; i<arr.length; i++){
+        result = callback(result, arr[i]);
+    }
+    return result;
+}
+let accarr = [2,35,8,98,67,3,91,4,7];
+console.log(customreduce(accarr, (acc, num)=> acc + num, 0))
