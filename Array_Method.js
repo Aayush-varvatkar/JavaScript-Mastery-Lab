@@ -1,4 +1,4 @@
-let num = [1, 2, 3, 5, 55, 64, 58];
+let num = [1, 2, 3, 5, 55, 64, 58, 85, 96, 47, 22, 21, 15, 54, 44];
 console.log(num);
 
 /*
@@ -37,6 +37,67 @@ console.log(r3)
 
 
 // Array from
-document.getElementsByClassName("class-name")
-let  a = document.getElementsByClassName("class-name")
-Array.from(a)
+// document.getElementsByClassName("class-name")
+// let  a = document.getElementsByClassName("class-name")
+// Array.from(a)
+
+
+// slice()      → Extracts elements without changing the original array.
+// array.slice(start, end);
+let arr = [1, 2, 3, 5, 55, 64, 58, 85, 96, 47, 22, 21, 15, 54, 44];
+let sliceres = arr.slice(3,9);
+console.log(sliceres);
+
+
+
+
+// splice()     → Adds, removes, or replaces elements by modifying the original array.
+// array.splice(startidx, deleteCount, item1, item2, ...);
+//      item1, item2 → Optional elements to insert.
+let arr2 = [1, 2, 3, 5, 55, 64, 58, 85, 96, 47, 22, 21, 15, 54, 44];
+console.log(arr2.splice(3,2,101,102));
+console.log(arr2);
+
+// indexof() method to find index of element
+console.log(arr2.indexOf(15));
+
+// includes() method to check if array contains the particular valus..
+console.log(arr2.includes(32));
+
+// join() array 
+console.log(arr2.join('.'));
+
+
+// Merge two arrays using spread operator.
+let num1 = [1,2,3];
+let num2 = [4,5,6];
+let num3 = [...num1, ...num2];
+console.log(num3);
+
+
+// Find maximum value using Math.max.
+let maxarr = [45, 12, 89, 34, 67, 100, 23];
+console.log(Math.max(...maxarr));
+console.log(Math.min(...maxarr));
+
+
+
+// Swap two variables using destructuring.
+let destrucarr = [2,6]
+let [a,b] = destrucarr;
+[a,b]  = [b,a] 
+console.log(a,b);
+
+// Arrary Sort
+let sortarr = [50, 10, 100, 5, 25];
+console.log(sortarr.sort((a,b)=> a-b)); // accending
+console.log(sortarr.sort((a,b)=> b-a)); // decending
+
+
+// concat():   concat() is an array method used to join two or more arrays and returns a new array.
+// let concatarr1 = [1, 2, 3];
+// let concatarr2 = [4, 5,9];
+let concatination = concatarr1.concat(concatarr2);
+console.log(concatination);
+
+
