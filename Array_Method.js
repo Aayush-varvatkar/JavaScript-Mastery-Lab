@@ -101,3 +101,39 @@ let concatination = concatarr1.concat(concatarr2);
 console.log(concatination);
 
 
+
+// Flat() method -   converts an array containing other arrays into a single-level array.
+let nestedarr = [1, 2, [3, 4], [5, 6]];
+let flatres = nestedarr.flat();
+console.log(flatres);
+
+
+
+
+// Set() -      Set is a built-in object that stores unique values only.
+//              Set is not an array method. It's a built-in JavaScript collection.
+
+let duplicatearr = [1, 2, 3, 2, 4, 3, 5, 1];
+
+let setres = new Set(duplicatearr);  // return object
+console.log(setres);
+
+let setArrayRes = [...new Set(duplicatearr)]  // returns array
+console.log(setArrayRes);
+
+// Set methods
+
+// add()
+setres.add(20);
+
+// delete()
+myset.delete(20);
+
+// has()
+console.log(myset.has(20)); 
+
+// size()
+console.log(myset.size);
+
+// Clear()
+myset.clear();
