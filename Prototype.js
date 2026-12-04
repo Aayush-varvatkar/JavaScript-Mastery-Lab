@@ -53,6 +53,6 @@ let greetperson = function(){
 const user1 = new person("Aayush", 22);
 const user2 = new person("Rahul", 25);
 
-person.prototype.greet = greetperson;
+person.prototype.greet = greetperson;  // here greet is the new property name.. created inside person function
 user1.greet();
 user2.greet();
